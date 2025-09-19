@@ -12,4 +12,7 @@ data_dict = {row.letter: row.code for (index, row) in data.iterrows()}
 input_name = input("Please enter your name: ")
 name_letters = list(input_name.upper())
 phonetic_name = [data_dict[letter] for letter in name_letters]
+# better approach
+# phonetic_name = [data_dict[letter] for letter in input_name]
+# Because list comprehension itself already produces a list. damn.
 print(f"Your code name list is: {phonetic_name}")
